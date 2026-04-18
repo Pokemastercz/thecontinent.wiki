@@ -1,6 +1,6 @@
 "Beanstown"  
 *-* KiviAkula
 
-"Bažinaté Savo"
+"Bažinaté Savo"  
 *-* Capitano
 
