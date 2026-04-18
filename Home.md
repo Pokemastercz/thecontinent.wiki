@@ -10,4 +10,4 @@ Where to go next:
 [System](url)
 [Map](url)
 [Lore](url)
-[Best Quotes](url)
+[Best Quotes](https://github.com/Pokemastercz/thecontinent/wiki/Best-Quotes-from-the-developpers-:D)
