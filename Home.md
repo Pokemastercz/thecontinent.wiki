@@ -11,3 +11,5 @@ Where to go next:
 [Map](url)  
 [Lore](url)  
 [Best Quotes](https://github.com/Pokemastercz/thecontinent/wiki/Best-Quotes-from-the-developpers-:D)
+
+**ENJOY** :3
