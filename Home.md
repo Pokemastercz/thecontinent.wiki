@@ -1,7 +1,5 @@
 **The Continent**
 
-*"Beanstown"*    
-*-* KiviAkula
 
 This is the official wiki of **The Continent** project.   
 **WELCOME!** >:}
