@@ -1,2 +1,2 @@
 Navigate to:  
-[Starting Page](https://github.com/Pokemastercz/thecontinent/wiki)
+[Starting Page](https://github.com/Pokemastercz/thecontinent/wiki) | [System](url) | [Map](url) | [Lore](url) | [Best Quotes](https://github.com/Pokemastercz/thecontinent/wiki/Best-Quotes-from-the-developpers-:D)
