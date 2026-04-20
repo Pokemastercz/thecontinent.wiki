@@ -2,7 +2,7 @@ The official rules of **The Continent**
 
 Chapters:  
 [Gameloop](url)  
-[Entities](url)  
+[Entities](Entities)  
 [Items](url)
 
 
