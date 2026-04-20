@@ -2,4 +2,4 @@
 Information about the game, rules...  
 **Everything** you can think of >:}  
 
-[Rules](url)
+[Rules](https://github.com/Pokemastercz/thecontinent/wiki/Rules)
