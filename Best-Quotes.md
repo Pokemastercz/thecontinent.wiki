@@ -4,5 +4,5 @@
 "Bažinaté Savo"  
 *-* Capitano  
 
-"Copyright infridgement."
+"Copyright infridgement."   
 *-* KiviAkula
