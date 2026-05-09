@@ -8,6 +8,6 @@ Where to go next:
 [System](System)  
 [Map](Map)  
 [Lore](Lore)  
-[Best Quotes](Best-Quotes-from-the-developpers-:D)
+[Best-Quotes](Best-Quotes-from-the-developpers-:D)
 
 **ENJOY** :3
