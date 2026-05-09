@@ -1,0 +1,1 @@
+The **Mainquels** are set 60 years after [The Great Rift](url).
