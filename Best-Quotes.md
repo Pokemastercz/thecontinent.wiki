@@ -2,5 +2,7 @@
 *-* KiviAkula
 
 "Bažinaté Savo"  
-*-* Capitano
+*-* Capitano  
 
+"Copyright infridgement."
+*-* KiviAkula
