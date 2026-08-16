@@ -1,0 +1,1 @@
+_The Continental War_ is the war that happened 60 years before the **mainquels**, it is in _The Continental War_ when hundreds of thousands have died in combat or as a result of combat (resulting in the decreased population of _The Continent_ during the **mainquels**).
