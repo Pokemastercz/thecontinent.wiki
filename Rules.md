@@ -4,7 +4,7 @@ Chapters:
 [Gameloop](url)  
 [Entities](Entities)  
 [Items](url)   
-[The theoretical magic](Magic) (this one added by Kivi)
+[The theoretical magic](Magic) (this one added by **Kivi**)
 
 
 
