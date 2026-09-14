@@ -1,1 +1,3 @@
-Any question relating to the Theoretical Physics of Magic will be answered by the [Magic Energy Commission of United Cantons of The Continent](M.E.C.) (therefore ask Capitano or someone who understands this thing just don't ask Kivi she doesn't have many brain cells and the ones she has *will* cease to exist if asked something about magic)
+Any question relating to the Theoretical Physics of Magic will be answered by the [Magic Energy Commission of United Cantons of The Continent](M.E.C.) (therefore ask Capitano or someone who understands this thing just don't ask Kivi she doesn't have many brain cells and the ones she has *will* cease to exist if asked something about magic).
+
+Rest will be added later due to the theory not being currently translated.
